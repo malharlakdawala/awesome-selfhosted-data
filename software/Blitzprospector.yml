@@ -1,0 +1,16 @@
+name: Blitzprospector
+source_code_url: https://github.com/awesome-selfhosted/awesome-selfhosted-data
+description: Self-hosted web interface for Blitz API providing people and company search, email verification, multi-user accounts, and CSV/CRM exports under the MIT license.
+license: MIT
+platforms:
+  - Docker
+tags:
+  - CRM
+  - Sales
+  - Lead Generation
+updated_at: '2026-08-5'
+archived: false
+current_release:
+tag:
+published_at:'2026-08-5'
+commit_history:
